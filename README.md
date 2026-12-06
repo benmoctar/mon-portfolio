@@ -2,7 +2,7 @@
 
 Portfolio de développeur full-stack (Java / Spring Boot / Angular, TypeScript / React Native), avec les CV téléchargeables.
 
-🔗 [Voir le site](https://mon-portfolio-ashy.vercel.app)
+🔗 [Voir le site](https://bichara-portfolio.vercel.app)
 
 ## Stack
 
