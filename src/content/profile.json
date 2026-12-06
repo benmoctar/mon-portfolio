@@ -1,0 +1,315 @@
+{
+  "identity": {
+    "first_name": "Bichara",
+    "last_name": "Moctar Cherif Ambadi",
+    "email": "moctarcherifbichara26@gmail.com",
+    "location": "Marseille",
+    "mobility": "Permis B, mobile partout en France",
+    "availability": "5 à 6 mois dès mars 2027",
+    "links": [
+      {
+        "label": "github.com/benmoctar",
+        "url": "https://github.com/benmoctar"
+      },
+      {
+        "label": "linkedin.com/in/bichara-moctar",
+        "url": "https://www.linkedin.com/in/bichara-moctar"
+      },
+      {
+        "label": "mon-portfolio-ashy.vercel.app",
+        "url": "https://mon-portfolio-ashy.vercel.app"
+      }
+    ]
+  },
+  "variants": [
+    {
+      "id": "backend",
+      "headline": "Stage Développeur Full-Stack Java / Spring Boot / Angular",
+      "summary": "Étudiant en M2 Ingénierie du Développement Logiciel à Aix-Marseille Université. Sur le PFE Alumni (équipe de 4), j'ai livré en TDD l'authentification JWT, les comptes provisoires restreints aux adresses AMU et la documentation OpenAPI d'une API Spring Boot 4 / Java 25 couverte par 51 tests, ainsi que les écrans Angular correspondants. Côté DevOps : Docker, GitLab CI/CD, GitHub Actions, Kubernetes et SonarQube en M2. 3 mois de stage full-stack en équipe Scrum de 8 développeurs sur une application en production, 1 an de développement web (Laravel, puis Spring Boot).",
+      "cv": "/cv/Bichara_Moctar_CV_Stage_FullStack_Java_Spring_Angular.pdf"
+    },
+    {
+      "id": "fullstack",
+      "headline": "Stage Développeur Full-Stack TypeScript / React Native",
+      "summary": "Étudiant en M2 Ingénierie du Développement Logiciel à Aix-Marseille Université. 3 mois de stage chez Ehope sur une application React Native / Expo en production, dans une équipe Scrum de 8 développeurs : fonctionnalités livrées à chaque sprint hebdomadaire, design tokens NativeWind, intégration d'API NestJS / PostgreSQL en TypeScript strict. Côté serveur, API Spring Boot développée en TDD sur le PFE Alumni (51 tests), et 1 an de développement web (Laravel, puis Spring Boot).",
+      "cv": "/cv/Bichara_Moctar_CV_Stage_FullStack_TypeScript_ReactNative.pdf"
+    }
+  ],
+  "experience": [
+    {
+      "id": "ehope",
+      "role": "Développeur Full-Stack (stage)",
+      "company": "Ehope",
+      "context": "startup civic-tech",
+      "location": "Télétravail",
+      "start": "2026-05-05",
+      "end": "2026-08-05",
+      "dates": "5 mai – 5 août 2026",
+      "duration": "3 mois",
+      "bullets": [
+        "Développé plusieurs fonctionnalités d'une application React Native / Expo en production (pages publiques, composants partagés, navigation), livrées dans les délais de sprint.",
+        "Mis en place un système de design tokens (NativeWind) et des mises en page adaptatives mobile / desktop, validés en code review par le développeur senior.",
+        "Intégré des endpoints REST NestJS / PostgreSQL en TypeScript strict ; CI GitHub Actions, hooks Husky (Biome, commitlint).",
+        "Travaillé dans une équipe de 8 développeurs en Scrum (sprints hebdomadaires, code reviews GitHub, tickets Jira)."
+      ],
+      "stack": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "NestJS",
+        "PostgreSQL",
+        "NativeWind",
+        "GitHub Actions",
+        "Jira"
+      ]
+    },
+    {
+      "id": "chadhubdigit",
+      "role": "Développeur Web",
+      "company": "ChadHubDigit",
+      "location": "N'Djamena, Tchad",
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "dates": "Janv. – Déc. 2023",
+      "duration": "12 mois",
+      "bullets": [
+        "Six premiers mois en PHP / Laravel : interfaces web MVC (routes, contrôleurs, templates Blade), authentification des utilisateurs, Bootstrap.",
+        "Six derniers mois en Java / Spring Boot : API sécurisée par Spring Security et JWT, persistance JPA / Hibernate sur MySQL.",
+        "Travail en équipe avec revues de code régulières et gestion de version Git."
+      ],
+      "stack": [
+        "PHP",
+        "Laravel",
+        "Bootstrap",
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "JPA / Hibernate",
+        "MySQL",
+        "Git"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "alumni",
+      "name": "PFE Alumni",
+      "description": "plateforme de suivi des anciens étudiants",
+      "status": "en cours",
+      "context": "M2 IDL, AMU",
+      "repository": "https://github.com/PFE-ALUMNI-AMU-2026-2027",
+      "bullets": [
+        "Projet en équipe de 4 pour un commanditaire AMU (responsable de formation) ; API REST Spring Boot 4 / Java 25 et front-end Angular 22.",
+        "Mes livraisons : session ouverte par lien magique avec émission d'un JWT signé (Spring Security OAuth2 Resource Server) et endpoint /me exposant le rôle de l'utilisateur.",
+        "Côté Angular : vérification du lien magique et espace connecté, écran d'administration (création de comptes provisoires, liste des utilisateurs) protégé par un guard de rôle testé.",
+        "Comptes provisoires créés par l'administrateur, limités aux adresses AMU, avec jeton d'activation et liste d'administration ; logique métier sortie des contrôleurs vers les services.",
+        "Architecture en couches (contrôleur, service, repository), DTO via ModelMapper, migrations Flyway, gestion globale des exceptions, documentation Swagger UI (springdoc-openapi).",
+        "TDD sur GitHub (pull requests revues) ; 51 tests JUnit 5 / Mockito, dont des tests d'intégration Spring Security."
+      ],
+      "stack": [
+        "Java 25",
+        "Spring Boot 4",
+        "Angular 22",
+        "Spring Security",
+        "JWT",
+        "PostgreSQL",
+        "Flyway",
+        "springdoc-openapi",
+        "JUnit 5",
+        "Mockito",
+        "TDD"
+      ]
+    },
+    {
+      "id": "escalade",
+      "name": "Club Escalade",
+      "description": "application web de gestion des membres",
+      "context": "M1 IDL, AMU",
+      "bullets": [
+        "Application Spring Boot en binôme : API REST sécurisée par rôles (Spring Security), persistance JPA / Hibernate sur PostgreSQL, réservation de créneaux, tableau de bord d'administration.",
+        "Architecture contrôleur / service / repository, tests JUnit 5 / Mockito, Maven, déploiement Docker via GitLab CI/CD."
+      ],
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "Spring Data JPA",
+        "PostgreSQL",
+        "Maven",
+        "Docker",
+        "GitLab CI/CD",
+        "JUnit 5"
+      ]
+    },
+    {
+      "id": "srv",
+      "name": "Projet SRV",
+      "description": "administration système et déploiement",
+      "context": "M1 IDL, AMU",
+      "bullets": [
+        "Serveur AlmaLinux 9 configuré en binôme : SSH, relais SMTP Postfix, déploiement d'une application Spring Boot sous Docker Compose."
+      ],
+      "stack": [
+        "AlmaLinux 9",
+        "Linux",
+        "SSH",
+        "Postfix",
+        "Docker Compose",
+        "Spring Boot"
+      ]
+    },
+    {
+      "id": "autopilot",
+      "name": "Job Autopilot",
+      "description": "pipeline d'agents pour la recherche de stage",
+      "status": "en construction",
+      "context": "Projet personnel",
+      "bullets": [
+        "Pipeline d'agents à responsabilité unique : sourcing des offres, scoring, adaptation du CV et de la lettre, relecture, candidature, suivi des réponses et relance à J+7.",
+        "Livré : profil maître YAML unique et CV Typst générés par variante (une page, lisibles par les ATS).",
+        "Prévu : backend Spring Boot + PostgreSQL sur un VPS avec Docker Compose, app iPhone Expo avec notifications."
+      ],
+      "stack": [
+        "Spring Boot",
+        "PostgreSQL",
+        "Docker Compose",
+        "Typst",
+        "Expo"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master 2 Ingénierie du Développement Logiciel (IDL)",
+      "school": "AMU / École Centrale Méditerranée",
+      "dates": "Sept. 2026 – Août 2027",
+      "courses": [
+        "DevOps (Docker, CI/CD, Kubernetes)",
+        "Qualité logicielle (JUnit, JaCoCo, SonarQube, JMeter, Selenium)",
+        "Architecture logicielle",
+        "Cloud Azure",
+        "Génie logiciel avancé",
+        "IHM",
+        "C++",
+        "Gestion de projet"
+      ]
+    },
+    {
+      "degree": "Master 1 Ingénierie du Développement Logiciel (IDL)",
+      "school": "Aix-Marseille Université",
+      "dates": "Sept. 2025 – Juin 2026",
+      "courses": []
+    },
+    {
+      "degree": "Licence 3 Informatique",
+      "school": "Université Clermont Auvergne",
+      "dates": "Sept. 2024 – Juin 2025",
+      "courses": [
+        "Algorithmique",
+        "Compilation",
+        "Réseaux",
+        "Machine Learning",
+        "Génie logiciel",
+        "Bases de données"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "backend",
+      "label": "Backend",
+      "items": [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "Spring Data JPA",
+        "Hibernate",
+        "API REST",
+        "JWT",
+        "NestJS",
+        "PHP / Laravel"
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "Frontend & mobile",
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "React Native",
+        "Expo",
+        "React",
+        "NativeWind",
+        "Tailwind CSS",
+        "Angular"
+      ]
+    },
+    {
+      "id": "data",
+      "label": "Bases de données",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "Flyway"
+      ]
+    },
+    {
+      "id": "devops",
+      "label": "DevOps & cloud",
+      "items": [
+        "Docker",
+        "Docker Compose",
+        "GitLab CI/CD",
+        "GitHub Actions",
+        "Jenkins",
+        "Maven",
+        "Linux",
+        "Git",
+        "Kubernetes (notions)",
+        "Azure (notions)",
+        "AWS (notions)"
+      ]
+    },
+    {
+      "id": "tests",
+      "label": "Tests & qualité",
+      "items": [
+        "JUnit 5",
+        "Mockito",
+        "TDD",
+        "tests d'intégration",
+        "JaCoCo",
+        "SonarQube",
+        "JMeter",
+        "Selenium",
+        "Swagger / OpenAPI",
+        "Clean Code",
+        "SOLID"
+      ]
+    },
+    {
+      "id": "methods",
+      "label": "Méthodes",
+      "items": [
+        "Scrum",
+        "GitHub Flow",
+        "code review",
+        "Jira"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "Français",
+      "level": "C2 (bilingue)"
+    },
+    {
+      "name": "Arabe",
+      "level": "C1"
+    },
+    {
+      "name": "Anglais",
+      "level": "B1 (documentation technique, échanges professionnels)"
+    }
+  ]
+}
