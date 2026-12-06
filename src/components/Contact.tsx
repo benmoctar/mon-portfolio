@@ -14,7 +14,7 @@ export function Contact() {
       <Reveal className="glow-border card relative overflow-hidden px-8 py-16 text-center sm:px-16">
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-cyan/10 via-transparent to-violet/15" />
         <div className="relative">
-          <p className="font-mono text-sm text-cyan">05 · contact</p>
+          <p className="font-mono text-sm text-cyan">06 · contact</p>
           <h2 className="mx-auto mt-3 max-w-2xl font-display text-3xl font-bold tracking-tight sm:text-5xl">
             Vous recrutez un stagiaire pour <span className="text-gradient">mars 2027</span> ?
           </h2>
